@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orbital – Privacy Policy</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      font-size: 17px;
+      line-height: 1.65;
+      color: #1c1c1e;
+      background: #f2f2f7;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    header { margin-bottom: 40px; }
+    header h1 { font-size: 28px; font-weight: 700; }
+    header p { color: #6c6c70; margin-top: 6px; font-size: 15px; }
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      margin-top: 36px;
+      margin-bottom: 10px;
+      color: #1c1c1e;
+    }
+    p { margin-bottom: 12px; color: #3a3a3c; }
+    ul { margin: 8px 0 12px 24px; color: #3a3a3c; }
+    ul li { margin-bottom: 4px; }
+    a { color: #007aff; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .nav { margin-bottom: 16px; font-size: 15px; }
+    .nav a { color: #007aff; }
+    @media (prefers-color-scheme: dark) {
+      body { color: #f2f2f7; background: #1c1c1e; }
+      h2 { color: #f2f2f7; }
+      p, ul { color: #ebebf5cc; }
+      header p { color: #8e8e93; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="nav"><a href="index.html">&larr; Orbital</a></p>
+    <header>
+      <h1>Privacy Policy</h1>
+      <p>Effective date: May 13, 2026</p>
+    </header>
+
+    <p>Orbital is an SSH client and server manager for iPhone. This policy explains how Orbital handles information when you use the app.</p>
+
+    <h2>Summary</h2>
+    <p>Orbital is designed as a local-first app. The app does not include ads, analytics SDKs, tracking SDKs, or an Orbital account service. Orbital does not send your server profiles, credentials, terminal sessions, metrics, or container information to the developer.</p>
+
+    <h2>Information Stored On Your Device</h2>
+    <p>Orbital stores app data locally on your device, including:</p>
+    <ul>
+      <li>Server profile names, hosts, ports, usernames, tags, notes, and preferences</li>
+      <li>Passwords and private keys stored in the iOS Keychain</li>
+      <li>Known-host fingerprints stored in the iOS Keychain</li>
+      <li>Server metric snapshots stored in the app's local database</li>
+      <li>Live Activity preference state stored in app preferences</li>
+    </ul>
+    <p>This information is used to provide SSH connections, saved server management, terminal sessions, metrics dashboards, container controls, known-host verification, credential management, and Live Activities.</p>
+
+    <h2>Credentials</h2>
+    <p>Orbital stores passwords and private keys in the iOS Keychain. The Credential Vault can be unlocked with Face ID or Touch ID, when available, so you can review and manage saved credential entries.</p>
+    <p>Orbital uses saved credentials only to connect to servers you configure or to perform actions you request.</p>
+
+    <h2>Server Connections</h2>
+    <p>Orbital connects to servers you configure using SSH. When you connect to a server, information such as commands, terminal input, server metrics, container information, and authentication material is transmitted between your device and that server as needed to provide the requested functionality.</p>
+    <p>The developer does not operate a relay service for these connections and does not receive this server data through Orbital.</p>
+
+    <h2>Local Network Access</h2>
+    <p>Orbital may request local network permission so it can connect to user-configured servers on your local network and trigger iOS local network authorization when needed.</p>
+
+    <h2>Pasteboard</h2>
+    <p>Orbital accesses the pasteboard only when you use actions such as paste, import, or copy for SSH keys.</p>
+
+    <h2>Live Activities</h2>
+    <p>Orbital can show selected server health information in Live Activities on the Lock Screen and Dynamic Island. Live Activity content is generated from metrics collected by the app from servers you configure.</p>
+
+    <h2>Data Collection</h2>
+    <p>Orbital does not collect personal data for the developer. Orbital does not use third-party analytics, advertising, or tracking services.</p>
+
+    <h2>Data Sharing</h2>
+    <p>Orbital does not sell or share your data with advertisers or data brokers.</p>
+    <p>Data may be sent to servers you configure when you connect to them over SSH or perform server actions. Those servers are controlled by you or by the parties you choose to connect to.</p>
+
+    <h2>Data Retention and Deletion</h2>
+    <p>Data stored by Orbital remains on your device until you delete it, uninstall the app, or clear it through app features such as deleting server profiles, deleting credentials, or clearing known-host entries.</p>
+
+    <h2>Children's Privacy</h2>
+    <p>Orbital is not directed to children and does not knowingly collect personal information from children.</p>
+
+    <h2>Changes to This Policy</h2>
+    <p>This policy may be updated as Orbital changes. The effective date above will be updated when material changes are made.</p>
+
+    <h2>Contact</h2>
+    <p>For privacy questions or support, contact: <a href="mailto:jonathanintheclouds@gmail.com">jonathanintheclouds@gmail.com</a></p>
+  </div>
+</body>
+</html>
